@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Hi-Lo.vcxproj" Id="365f71a7-caea-4829-a26d-2e2f437de188" />
+</Solution>
